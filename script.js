@@ -37,7 +37,7 @@ const shipkidsData = [
     { id: 34, name: "Кресент", parents: ["Найтмер", "Киллер"], image: "images/crescent0.webp", page: "/home/characters/crescent.html" },
     { id: 35, name: "Старкросс", parents: ["Кросс", "Дрим"], image: "images/starcross0.webp", page: "/home/characters/starcross.html" },
     { id: 36, name: "Сэлвидж", parents: ["Рипер", "Гено"], image: "images/salvage0.webp", page: "/home/characters/salvage.html" },
-    //{ id: 37, name: "Гуффе", parents: ["Эррор", "Инк"], image: "images/guffe0.webp", page: "/home/characters/guffe.html" },
+    { id: 37, name: "Гафф", parents: ["Эррор", "Инк"], image: "images/guffe0.webp", page: "/home/characters/guffe.html" },
     //{ id: 38, name: "Лифэл", parents: ["Рипер", "Фатал Эррор"], image: "images/lethal0.webp", page: "/home/characters/lethal.html" },
     //{ id: 39, name: "Алоэ", parents: ["Хоррор", "Фарм"], image: "images/aloe0.webp", page: "/home/characters/aloe.html" },
     //{ id: 40, name: "Литмус", parents: ["Хоррор", "Фарм"], image: "images/litmus0.webp", page: "/home/characters/litmus.html" },
