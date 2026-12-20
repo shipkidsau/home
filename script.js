@@ -51,7 +51,7 @@ const shipkidsData = [
     { id: 48, name: "Айхор Хавок", parents: ["Гено", "Инк"], image: "images/ichorhavoc0.webp", page: "/home/characters/ichor_havoc.html" },
     { id: 49, name: "Софизм", parents: ["Эррор", "Гено"], image: "images/sophism0.webp", page: "/home/characters/sophism.html" },
     //{ id: 50, name: "Эон", parents: ["Эррор", "Гено"], image: "images/eon0.webp", page: "/home/characters/eon.html" },
-    //{ id: 51, name: "0", parents: ["0", "0"], image: "images/0.webp", page: "/home/characters/0.html" },
+    { id: 51, name: "Оникс", parents: ["Рипер", "Гено"], image: "images/onyx0.webp", page: "/home/characters/onyx.html" },
     { id: 52, name: "Левон", parents: ["Рипер", "Гено"], image: "images/levon0.webp", page: "/home/characters/levon.html" }
     //{ id: 0, name: "0", parents: ["0", "0"], image: "images/0.webp", page: "/home/characters/0.html" },
     //{ id: 0, name: "0", parents: ["0", "0"], image: "images/0.webp", page: "/home/characters/0.html" },
