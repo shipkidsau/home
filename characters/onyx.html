@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оникс</title>
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/home/apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/home/android-icon-192x192.png">
+    <link rel="icon" type="image/x-icon" href="/home/favicon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/home/favicon-32x32.png">
+    <link rel="manifest" href="/home/manifest.json">
+    <meta name="theme-color" content="#0F0F23">
+
+    <link rel="stylesheet" href="/home/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="/home/index.html" class="logo">Шипкиды</a>
+            <nav class="nav">
+                <a href="/home/faq.html" class="nav-link faq-link">FAQ</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="character-section">
+        <div class="container">
+
+            <!-- Заголовок -->
+            <h1 class="character-title">Оникс</h1>
+
+            <!-- Основная информация с фото -->
+            <div class="character-main-info">
+                <!-- Ключевая информация в прямоугольнике -->
+                <div class="character-key-info">
+                    <!-- Фото персонажа -->
+                    <div class="character-image-container">
+                        <div class="character-image">
+                            <img src="/home/images/onyx0.webp" alt="Оникс, Onyx Sans, Onyx!Sans" 
+                                onerror="this.src='https://via.placeholder.com/400x400/2d3748/9099EF?text=🖼️'">
+                        </div>
+                    </div>
+                    <!-- Содержимое (по умолчанию открыто) -->
+                    <div class="info-content" id="key-info-content">
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <span class="info-label">Автор:</span>
+                                <span class="info-value"><a href="https://www.tumblr.com/evaundertale">@evaundertale</a></span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Родители:</span>
+                                <span class="info-value">Рипер и Гено</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Пол:</span>
+                                <span class="info-value">мужской</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Возраст:</span>
+                                <span class="info-value">12-14 лет</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">День рождения:</span>
+                                <span class="info-value">неизвестен</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Разделы с информацией -->
+            <div class="character-sections">
+
+                <!-- Оригинальный референс с картинкой -->
+                <section class="character-section-item reference-section">
+                    <div class="section-header">
+                        <h2>Оригинальный референс</h2>
+                        <button class="collapse-toggle" data-target="reference-content">
+                            <span class="toggle-icon">ᨆ</span>
+                        </button>
+                    </div>
+                    <div class="section-content" id="reference-content">
+                        <div class="reference-image">
+                            <img src="/home/images/onyx1.webp" alt="Оригинальный референс"
+                                 onerror="this.src='https://via.placeholder.com/300x200/2d3748/9099EF?text=📎'">
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Характер -->
+                <section class="character-section-item">
+                    <div class="section-header">
+                        <h2>Характер</h2>
+                        <button class="collapse-toggle" data-target="personality-content">
+                            <span class="toggle-icon">ᨆ</span>
+                        </button>
+                    </div>
+                    <div class="section-content" id="personality-content">
+                        <ul>
+                            <li>Грустный депрессивный мальчик;</li>
+                            <li>Раньше Оникс был более радостным, ярким и пушистым, но с десяти лет ему стали сниться не очень хорошие сны, из-за чего он отдалился от окружающих.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- История -->
+                <section class="character-section-item">
+                    <div class="section-header">
+                        <h2>История</h2>
+                        <button class="collapse-toggle" data-target="history-content">
+                            <span class="toggle-icon">ᨆ</span>
+                        </button>
+                    </div>
+                    <div class="section-content" id="history-content">
+                        <p>Неизвестна.</p>                                        
+                    </div>
+                </section>
+
+                <!-- Взаимоотношения -->
+                <section class="character-section-item">
+                    <div class="section-header">
+                        <h2>Взаимоотношения</h2>
+                        <button class="collapse-toggle" data-target="relationships-content">
+                            <span class="toggle-icon">ᨆ</span>
+                        </button>
+                    </div>
+                    <div class="section-content" id="relationships-content">
+                        <ul>
+                            <li>Оникс любит своих родителей, но находится в таком возрасте, в котором не принято открыто показывать привязанность;</li>
+                            <li>Оникс охотнее общается с младшими сиблингами, нежели со старшими.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Способности -->
+                <section class="character-section-item">
+                    <div class="section-header">
+                        <h2>Способности</h2>
+                        <button class="collapse-toggle" data-target="abilities-content">
+                            <span class="toggle-icon">ᨆ</span>
+                        </button>
+                    </div>
+                    <div class="section-content" id="abilities-content">
+                        <p>Чёткое описание способностей отсутствует. Известно лишь, что у него нет способностей Рипера, если только Оникс не держит косу.</p>
+                    </div>
+                </section>
+
+                <!-- Особенности и факты -->
+                <section class="character-section-item">
+                    <div class="section-header">
+                        <h2>Особенности и факты</h2>
+                        <button class="collapse-toggle" data-target="facts-content">
+                            <span class="toggle-icon">ᨆ</span>
+                        </button>
+                    </div>
+                    <div class="section-content" id="facts-content">
+                        <ul>
+                            <li>Оникс раньше любил кроликов в детстве, хотя никто точно не знает, почему;</li>
+                            <li>Оникс больше всего похож на поттеромана и поклонника Перси Джексона. Он читает так много книг, что, можно ожидать, будет тайным фанатом чего-то ещё;</li>
+                            <li>С тех пор, как он увидел, как кто-то из его сиблингов случайно убил животное прикосновением, Оникс боится прикасаться к животным.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Другие версии -->
+                <section class="character-section-item optional-section">
+                    <div class="section-header">
+                        <h2>Другие версии</h2>
+                        <button class="collapse-toggle" data-target="other-versions-content">
+                            <span class="toggle-icon">ᨆ</span>
+                        </button>
+                    </div>
+                    <div class="section-content" id="other-versions-content">
+                        <div class="reference-image">
+                            <img src="/home/images/onyx2.webp" alt="Старый дизайн"
+                                 onerror="this.src='https://via.placeholder.com/300x200/2d3748/9099EF?text=📎'">
+                            <p>Старый дизайн Оникса</p>
+                        </div>
+                    </div>    
+                </section>
+                
+                <!-- Ссылки -->
+                <section class="character-section-item">
+                    <div class="section-header">
+                        <h2>Ссылки</h2>
+                        <button class="collapse-toggle" data-target="links-content">
+                            <span class="toggle-icon">ᨆ</span>
+                        </button>
+                    </div>
+                    <div class="section-content" id="links-content">
+                        <ul class="links-list">
+                            <li><a href="https://www.tumblr.com/evaundertale/655902678058139648?source=share" target="_blank">Немного об Ониксе;</a></li>
+                            <li><a href="https://www.tumblr.com/evaundertale/675592027460780032/how-would-younger-onyx-look-like?source=share" target="_blank">Маленький и взрослый Оникс.</a></li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    Все права на персонажей принадлежат их владельцам.
+                </div>
+                <div class="footer-links">
+                    <a href="mailto:xikkamao@gmail.com" class="footer-email">
+                        xikkamao@gmail.com
+                    </a>
+                    <a href="https://pay.cloudtips.ru/p/a3082680" class="support-btn">
+                        Поддержать проект
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/home/script.js"></script>
+</body>
+
+</html>
