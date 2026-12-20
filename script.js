@@ -3,7 +3,7 @@ const shipkidsData = [
     //{ id: 0, name: "0", parents: ["0", "0"], image: "images/0.webp", page: "/home/characters/0.html" },
     //{ id: 1, name: "Абстракт", parents: ["Рипер", "Инк"], image: "images/abstract.jpg" },
     { id: 2, name: "Алуреон", parents: ["Гено", "Эррор"], image: "images/alureon3.jpg", page: "/home/characters/alureon.html"  },
-    //{ id: 3, name: "Анколи", parents: ["Рипер", "Гено"], image: "images/ankoli.jpg" },
+    { id: 3, name: "Анколи", parents: ["Рипер", "Гено"], image: "images/ancolie0.webp", page: "/home/characters/ancolie.html"  },
     //{ id: 4, name: "Аномалия 64", parents: ["Эррор", "Киллер"], image: "images/anomaly64.jpg" },
     { id: 5, name: "Белладонна", parents: ["Даст", "Ласт"], image: "images/belladonna0.png", page: "/home/characters/belladonna.html"  },
     //{ id: 6, name: "Кей", parents: ["Даст", "Ласт"], image: "images/kay.jpg", page: "characters/kay.html" },
